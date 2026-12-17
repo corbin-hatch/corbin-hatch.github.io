@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exploring the Southwest</title>
+    <link rel="stylesheet" href="css/scratch.css">
+</head>
+
+<body id="top">
+
+    <!-- Navigation bar -->
+    <div class="navbar">
+        <a href="index.html">Professional Website</a>
+        <a href="#destinations">Destinations</a>
+        <a href="#activities">Activities</a>
+        <a href="#statistics">Statistics</a>
+        <a href="app.html">Adventure Planner</a>
+    </div>
+
+    <!-- Title and introduction -->
+    <div class="header">
+        <h1>Exploring the Southwest</h1>
+        <p>Discovering the natural beauty of the American Southwest</p>
+    </div>
+
+    <div class="content">
+        <h2>Why I Love Nature</h2>
+
+        <p>
+            Growing up in Arizona, I have developed an appreciation
+            for the outdoors. From the red rocks of Sedona to the
+            forests of Flagstaff, the Southwest offers incredible
+            opportunities for exploration and adventure.
+        </p>
+
+        <img src="assets/img/sedona.jpg" alt="Red rocks in Sedona, Arizona">
+    </div>
+
+    <!-- Nested ordered and unordered lists -->
+    <div class="content" id="destinations">
+        <h2>My Favorite Outdoor Destinations</h2>
+
+        <ol>
+            <li>Arizona
+                <ul>
+                    <li>Sedona</li>
+                    <li>Grand Canyon</li>
+                    <li>Flagstaff</li>
+                    <li>Petrified Forest</li>
+                </ul>
+            </li>
+
+            <li>Utah
+                <ul>
+                    <li>Zion National Park</li>
+                    <li>Bryce Canyon National Park</li>
+                    <li>Arches National Park</li>
+                </ul>
+            </li>
+
+            <li>Colorado
+                <ul>
+                    <li>Rocky Mountain National Park</li>
+                    <li>Great Sand Dunes National Park</li>
+                </ul>
+            </li>
+        </ol>
+    </div>
+
+    <!-- Outdoor activities -->
+    <div class="content" id="activities">
+        <h2>Outdoor Activities</h2>
+
+        <ul>
+            <li>Hiking</li>
+            <li>Camping</li>
+            <li>Stargazing</li>
+            <li>Rock Climbing</li>
+            <li>Photography</li>
+        </ul>
+
+        <img src="assets/img/zion.jpg" alt="Zion National Park">
+    </div>
+
+    <!-- YouTube video -->
+    <div class="content">
+        <h2>13 Things to Do in Sedona, Arizona</h2>
+
+        <iframe
+            width="560"
+            height="315"
+            src="https://www.youtube.com/embed/_qHjLngt7OI?si=e4YL56YWhLsHLHPT"
+            title="13 Things to Do in Sedona, Arizona"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen>
+        </iframe>
+    </div>
+
+    <!-- Tableau visualization -->
+    <div class="content" id="statistics">
+        <h2>National Parks by the Numbers</h2>
+
+        <p>
+            Explore data about America's national parks
+            using the interactive visualization below.
+        </p>
+
+        <div class="tableauPlaceholder" id="viz1797499163044" style="position: relative">
+            <noscript>
+                <a href="https://public.tableau.com/views/USNationalParksVisitationTrends/Dashboard">
+                    <img alt="U.S. National Parks Visitation Trends"
+                         src="https://public.tableau.com/static/images/US/USNationalParksVisitationTrends/Dashboard/1_rss.png">
+                </a>
+            </noscript>
+            <object class="tableauViz" style="display: none;" aria-label="U.S. National Parks Visitation Trends">
+                <param name="host_url" value="https%3A%2F%2Fpublic.tableau.com%2F">
+                <param name="embed_code_version" value="3">
+                <param name="site_root" value="">
+                <param name="name" value="USNationalParksVisitationTrends/Dashboard">
+                <param name="tabs" value="no">
+                <param name="toolbar" value="yes">
+                <param name="static_image" value="https://public.tableau.com/static/images/US/USNationalParksVisitationTrends/Dashboard/1.png">
+                <param name="animate_transition" value="yes">
+                <param name="display_static_image" value="yes">
+                <param name="display_spinner" value="yes">
+                <param name="display_overlay" value="yes">
+                <param name="display_count" value="yes">
+                <param name="language" value="en-US">
+            </object>
+        </div>
+        <script>
+            const viz = document.querySelector("#viz1797499163044 .tableauViz");
+            viz.style.width = "100%";
+            viz.style.height = "1027px";
+            const tableauScript = document.createElement("script");
+            tableauScript.src = "https://public.tableau.com/javascripts/api/viz_v1.js";
+            viz.parentNode.insertBefore(tableauScript, viz);
+        </script>
+        <p><a href="https://public.tableau.com/views/USNationalParksVisitationTrends/Dashboard">Open the dashboard on Tableau Public</a></p>
+
+    </div>
+
+    <!-- Web application -->
+    <div class="content">
+        <h2>Plan Your Next Adventure</h2>
+
+        <p>Not sure which national park to visit?</p>
+
+        <a href="app.html">Try My Adventure Planner</a>
+    </div>
+
+    <!-- Footer and on-page anchor -->
+    <div class="footer">
+        <p>Created by Corbin Hatch</p>
+        <a href="#top">Back to Top</a>
+        <a href="index.html">Professional Website</a>
+    </div>
+
+</body>
+</html>
