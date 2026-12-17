@@ -1,0 +1,94 @@
+
+/* General webpage styling */
+body {
+    background-color: #f4efe6;
+    color: #333333;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Navigation bar */
+.navbar {
+    background-color: #263e32;
+    padding: 20px;
+    text-align: center;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+.navbar a:hover {
+    color: #e5bf83;
+}
+
+/* Main header */
+.header {
+    background-color: #3d5a45;
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.header h1 {
+    font-size: 45px;
+    margin: 0;
+}
+
+/* Content sections */
+.content {
+    background-color: white;
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #00000015;
+}
+
+/* Headings */
+h1, h2 {
+    font-family: Georgia, serif;
+}
+
+h2 {
+    color: #263e32;
+}
+
+/* Images */
+img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+/* Embedded content */
+iframe {
+    max-width: 100%;
+    border: none;
+}
+
+/* Hyperlinks */
+a {
+    color: #a85e3b;
+    font-weight: bold;
+}
+
+/* Footer */
+.footer {
+    background-color: #263e32;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+.footer a {
+    color: white;
+    margin: 10px;
+}
+
+/* Smooth scrolling for on-page anchors */
+html {
+    scroll-behavior: smooth;
+}
